@@ -1,0 +1,41 @@
+<!--
+References:
+- INFR3120U Lecture slides & in class exercise materials
+- MEAN Stack Development.pptx (rendering ejs views)
+- In class register.ejs and login.ejs files for reference
+- bootstrap 5.3.8
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title><%= title %> | StudyTrack</title>
+
+    <!-- bootstrap stylesheet -->
+     <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+
+    <!-- custom stylesheet -->
+     <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+
+    <!-- navigation -->
+     <header id="navigation">
+        <div class="container">
+            <h1>StudyTrack</h1>
+
+            <nav>
+                <a href="/">Home</a>
+                <a href="/assignments">My Assignments</a>
+                <a href="/assignments/add">Add Assignment</a>
+            </nav>
+        </div>
+     </header>
+</body>
+
+</html>
