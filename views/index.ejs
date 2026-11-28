@@ -1,11 +1,64 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title><%= title %></title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
-  </head>
-  <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
-  </body>
-</html>
+<!--
+References:
+- INFR3120U Lecture slides & in class exercise materials
+- MEAN Stack Development.pptx (rendering ejs views)
+- In class register.ejs and login.ejs files for reference
+- homepage structure
+-->
+
+<%- include('partials/header') %>
+
+<!-- splash page -->
+
+<main>
+  <section id="hero">
+    <div class="container">
+
+      <p class ="subtitle">YOUR ACADEMIC ORGANIZER</p>
+
+      <h2>Stay Organized.<br>Stay Ahead.</h2>
+
+      <p>
+        Manage your assignments, track deadlines
+        and monitor your progress in one place.
+      </p>
+      <a 
+        href="/assignments" class="btn btn-primary">
+        View My Assignments
+      </a>
+    </div>
+  </section>
+
+  <!-- application features -->
+   <section id="features" class="container">
+
+    <h2>Make Your Academic Life Easier</h2>
+    <!-- bootstrap row groups for 3 feature columns -->
+    <div class="row">
+      <div class="col-md-4">
+        <div class="feature">
+          <h3>Stay Organized</h3>
+          <p>Keep all of your assignments in one place.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature">
+          <h3>Track Deadlines</h3>
+          <p>Keep track of upcoming due dates.</p>
+        </div>
+
+      <div class="col-md-4">
+        <div class="feature">
+          <h3>Monitor Progress</h3>
+          <p>Update your assignment completion status.</p>
+        </div>
+
+
+      </div>
+
+    </div>
+   </section>
+
+</main>
+<%- include('partials/footer') %>
