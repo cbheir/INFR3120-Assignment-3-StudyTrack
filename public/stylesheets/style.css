@@ -1,8 +1,101 @@
+/*
+Reference: 
+- INFR3120U Lecture slides & in class exercise materials
+- Previous stylesheets from assignment 1 & 2
+- Colour picker online to help with colour scheme
+*/
+
+/* remove default spacing & establish font & colour scheme */
 body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fcf9f3;
+  color: #293451;
 }
 
-a {
-  color: #00B7FF;
+/* navigation */
+
+#navigation {
+  background-color: #fcf9f3;
+  padding: 25px;
+  text-align: center;
+}
+
+#navigation h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+#navigation a {
+  color: #293451;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+#navigation a:hover {
+  color: #986078;
+}
+
+/* splash homepage */
+
+#hero {
+  background-color: #f4dce4;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+#hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+#hero p {
+  margin-bottom: 25px;
+}
+
+.subtitle {
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* customize bootstrap buttons */
+.btn-primary {
+  background-color: #293451;
+  border-color: #293451;
+}
+/* add hover to change colour once user hovers over button */
+.btn-primary:hover {
+  background-color: #465575;
+  border-color: #465575;
+}
+
+/* application features */
+#features {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  text-align: center;
+}
+
+#features h2 {
+  margin-bottom: 30px;
+}
+
+.feature {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border: 1px solid #f4dce4;
+  border-radius: 10px;
+}
+
+#footer {
+  background-color: #293451;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+#footer p {
+  margin: 5px;
 }
