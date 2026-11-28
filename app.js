@@ -8,6 +8,31 @@ var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 
 var app = express();
+/* 
+Reference: 
+INFR3120U Lecture Slides and In Class Material
+- CRUD Part 1.zip: webproject/config/app.js
+- used it for assistance in database configuration path for studytrack 
+*/
+
+// import mongoose & database config
+const mongoose = require('mongoose');
+let DB = require('./config/db');
+
+// connect to mongodb atlas
+mongoose.connect(DB.URI);
+
+// monitor database connection
+let mongoDB = mongoose.connection;
+
+mongoDB.on('error', console.error.bind(console, 'Connection Error'));
+
+mongoDB.once('open', () => {
+  console.log('Connected to StudyTrack MongoDB');
+
+
+})
+
 
 // view engine setup
 app.set('views', path.join(__dirname, 'views'));
