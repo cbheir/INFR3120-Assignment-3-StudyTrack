@@ -21,6 +21,8 @@ let DB = require('./config/db');
 
 // connect to mongodb atlas
 mongoose.connect(DB.URI);
+// register assignment model
+require('./models/assignment');
 
 // monitor database connection
 let mongoDB = mongoose.connection;
