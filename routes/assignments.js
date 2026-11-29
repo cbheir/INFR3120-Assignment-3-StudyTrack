@@ -6,6 +6,12 @@ INFR3120U Lecture Slides and In Class Material
 - MEAN stack development.pptx - mvc pattern
 */
 
+// import express
+var express = require('express')
+
+// create express router
+var router = express.Router();
+
 // import assignment controller
 const assignmentController = require('../controllers/assignment');
 
