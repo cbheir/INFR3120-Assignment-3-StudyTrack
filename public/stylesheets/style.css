@@ -115,3 +115,19 @@ body {
   margin-top: 25px;
   background-color: white;
 }
+
+/* assignment form */
+
+#assignment-form {
+  max-width: 750px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+#assignment-form h2 {
+  margin-bottom: 15px;
+}
+
+#assignment-form form {
+  margin-top: 25px;
+}
