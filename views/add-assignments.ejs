@@ -1,0 +1,69 @@
+<!--
+References:
+- INFR3120U Lecture slides & in class exercise materials
+- MEAN stack development.pptx
+- in class register.ejs and login.ejs
+- bootstrap
+-->
+
+
+<%- include('partials/header') %>
+
+<main class="container" id="assignment-form">
+
+    <h2>Add Assignment</h2>
+
+ <p>Enter your assignment information below.</p>
+
+ <!-- submit assignment info to post route -->
+  <form action="/assignments/add" method="post">
+
+    <fieldset class="form-group mb-3">
+        <label for="name">Assignment Name</label>
+        <input type="text" class="form-control"
+            id="name" name="name" required>
+    </fieldset>
+
+    <fieldset class="form-group mb-3"> 
+        <label for="course">Course</label>
+        <input type="text" class="form-control"
+            id="course" name="course" required>
+    </fieldset>
+
+    <fieldset class="form-group mb-3"> 
+        <label for="course">Due Date</label>
+        <input type="date" class="form-control"
+            id="dueDate" name="dueDate" required>
+    </fieldset>
+
+    <fieldset class="form-group mb-3"> 
+        <label for="course">Status</label>
+        <select class="form-control"
+            id="status" name="status" required>
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+        </select>
+    </fieldset>
+
+    <fieldset class="form-group mb-3"> 
+        <label for="description">Description</label>
+        <textarea class="form-control"
+            id="description" name="description">
+        </textarea>
+    </fieldset>
+
+
+<!-- submission and cancellation buttons-->
+    <button type="submit" class="btn btn-primary">
+        Save Assignment
+    </button>
+
+    <a href="/assignments" class="btn btn-secondary">
+        Cancel
+    </a>
+
+  </form>
+</main>
+
+<%- include('partials/footer') %>
