@@ -7,6 +7,9 @@ var logger = require('morgan');
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 
+// import assignment routes
+var assignmentsRouter = require('./routes/assignments')
+
 var app = express();
 /* 
 Reference: 
@@ -50,6 +53,9 @@ app.use('/bootstrap', express.static(path.join(__dirname, 'node_modules/bootstra
 
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
+
+// mount assignment routes
+app.use('/assignments', assignmentsRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
