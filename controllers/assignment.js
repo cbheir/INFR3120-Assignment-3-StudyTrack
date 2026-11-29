@@ -97,3 +97,17 @@ exports.update = async function(req, res, next) {
 }
 
 };
+
+// delete selected assignment
+exports.delete = async function(req, res, next) {
+    try {
+        await Assignment.deleteOne({
+            _id: req.params.id
+        });
+
+        // redirect to assignment listing page
+        res.redirect('/assignments');
+    } catch (err) {
+        return next(err);
+    }
+};
