@@ -1,0 +1,53 @@
+<!--
+References:
+- INFR3120U Lecture slides & in class exercise materials
+- MEAN stack development.pptx
+- in class register.ejs and login.ejs
+- bootstrap
+-->
+
+<%- include('partials/header') %>
+
+<main class="container" id="assignment-list">
+<!-- page heading for assignments -->
+ <h2>My Assignments</h2>
+
+ <p>View and manage your academic assignments.</p>
+
+ <!-- link to assignment creation page -->
+  <a href="/assignments/add" class="btn btn-primary">
+    Add Assignment
+  </a>
+
+  <!-- display assignment records -->
+   <table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Assignment</th>
+            <th>Course</th>
+            <th>Due Date</th>
+            <th>Status</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <!-- retrieved from mongodb, loop through assignments -->
+         <% for (var i = 0; i < assignments.length; i++) {%>
+            <tr>
+                <td><%= assignments[i].name %></td>
+                <td><%= assignments[i].course %></td>
+                <td><%= assignments[i].dueDate %></td>
+                <td><%= assignments[i].status %></td>
+                <td><%= assignments[i].description %></td>
+            </tr>
+            <% } %>
+    
+        
+    </tbody>
+
+   </table>
+
+</main>
+
+<%- include('partials/footer') %>
