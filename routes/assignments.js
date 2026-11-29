@@ -18,5 +18,11 @@ const assignmentController = require('../controllers/assignment');
 // GET route, display all assignments
 router.get('/', assignmentController.list);
 
+// GET route to display assignment creation form
+router.get('/add', assignmentController.displayAdd);
+
+// POST route to save new assignment
+router.post('/add', assignmentController.create);
+
 // export router
 module.exports = router;
