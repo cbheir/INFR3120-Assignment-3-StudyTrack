@@ -24,5 +24,11 @@ router.get('/add', assignmentController.displayAdd);
 // POST route to save new assignment
 router.post('/add', assignmentController.create);
 
+// display edit assignment form
+router.get('/edit/:id', assignmentController.displayEdit);
+
+// submit updated assignment info
+router.post('/edit/:id', assignmentController.update);
+
 // export router
 module.exports = router;
