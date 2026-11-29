@@ -28,6 +28,7 @@ References:
             <th>Due Date</th>
             <th>Status</th>
             <th>Description</th>
+            <th>Actions</th>
         </tr>
     </thead>
 
@@ -40,6 +41,12 @@ References:
                 <td><%= assignments[i].dueDate %></td>
                 <td><%= assignments[i].status %></td>
                 <td><%= assignments[i].description %></td>
+                <td>
+                    <a href="/assignments/edit/<%= assignments[i]._id %>"
+                        class="btn btn-primary">
+                        Edit
+                    </a>
+                </td>
             </tr>
             <% } %>
     
