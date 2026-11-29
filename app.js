@@ -7,8 +7,6 @@ var logger = require('morgan');
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 
-// import assignment routes
-var assignmentsRouter = require('./routes/assignments')
 
 var app = express();
 /* 
@@ -24,8 +22,12 @@ let DB = require('./config/db');
 
 // connect to mongodb atlas
 mongoose.connect(DB.URI);
+
 // register assignment model
 require('./models/assignment');
+
+// import assignment routes
+var assignmentsRouter = require('./routes/assignments')
 
 // monitor database connection
 let mongoDB = mongoose.connection;
