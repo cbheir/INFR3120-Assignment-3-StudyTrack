@@ -24,3 +24,25 @@ exports.list = async function(req, res, next) {
         return next(err)
     }
 };
+
+// display assignment creation form
+exports.displayAdd = function(req, res, next) {
+    res.render('add-assignment', {
+        title: 'Add Assignment'
+    });
+};
+
+// create, save new assignment
+
+exports.create = async function(req, res, next) {
+    try {
+        const assignment = new Assignment(req.body);
+
+        // save assignment to mongodb
+        await assignment.save();
+        res.redirect('/assignments');
+
+    } catch (err) {
+        return next(err);
+    }
+};
