@@ -1,0 +1,16 @@
+/* 
+Reference: 
+INFR3120U Lecture Slides and In Class Material
+- express generator routing structure
+- mongodb.pptx - find()
+- MEAN stack development.pptx - mvc pattern
+*/
+
+// import assignment controller
+const assignmentController = require('../controllers/assignment');
+
+// GET route, display all assignments
+router.get('/', assignmentController.list);
+
+// export router
+module.exports = router;
