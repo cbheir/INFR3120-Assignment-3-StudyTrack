@@ -30,5 +30,8 @@ router.get('/edit/:id', assignmentController.displayEdit);
 // submit updated assignment info
 router.post('/edit/:id', assignmentController.update);
 
+// POST route to delete assignment
+router.post('/delete/:id', assignmentController.delete);
+
 // export router
 module.exports = router;
