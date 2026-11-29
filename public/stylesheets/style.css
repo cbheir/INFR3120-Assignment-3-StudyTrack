@@ -99,3 +99,19 @@ body {
 #footer p {
   margin: 5px;
 }
+
+/* assignment listing page */
+
+#assignment-list {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+#assignment-list h2 {
+  margin-bottom: 15px;
+}
+
+#assignment-list table {
+  margin-top: 25px;
+  background-color: white;
+}
