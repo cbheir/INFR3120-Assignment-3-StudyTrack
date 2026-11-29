@@ -1,0 +1,78 @@
+<!--
+References:
+- INFR3120U Lecture slides & in class exercise materials
+- MEAN stack development.pptx
+- in class register.ejs and login.ejs
+- bootstrap
+-->
+
+<%- include('partials/header') %>
+
+
+<main class="container" id="assignment-form">
+
+    <h2>Edit Assignment</h2>
+
+ <p>Update your assignment information below.</p>
+
+ <!-- submit updated assignment info -->
+  <form action="/assignments/edit/<%= assignment._id %>" 
+    method="post">
+
+    <fieldset class="form-group mb-3">
+        <label for="name">Assignment Name</label>
+        <input type="text" class="form-control"
+            id="name" name="name" 
+            value="<%= assignment.name %>" required>
+    </fieldset>
+
+    <fieldset class="form-group mb-3"> 
+        <label for="course">Course</label>
+        <input type="text" class="form-control"
+            id="course" name="course"
+            value="<%= assignment.course %>" required>
+    </fieldset>
+
+    <fieldset class="form-group mb-3"> 
+        <label for="dueDate">Due Date</label>
+        <input type="date" class="form-control"
+            id="dueDate" name="dueDate"
+            value="<%= assignment.dueDate %>" required>
+    </fieldset>
+
+    <fieldset class="form-group mb-3"> 
+        <label for="status">Status</label>
+
+        <select class="form-control"
+            id="status" name="status" required>
+
+            <option <%= assignment.status === 'Not Started' ? 'selected' : '' %>>
+                Not Started</option>
+            <option <%= assignment.status === 'In Progress' ? 'selected' : '' %>>
+                In Progress</option>
+            <option <%= assignment.status === 'Completed' ? 'selected' : '' %>>
+                Completed</option>
+        </select>
+    </fieldset>
+
+    <fieldset class="form-group mb-3"> 
+        <label for="description">Description</label>
+        <textarea class="form-control"
+            id="description" name="description"><%= assignment.description %></textarea>
+    </fieldset>
+
+
+<!-- submission and cancellation buttons-->
+    <button type="submit" class="btn btn-primary">
+        Update Assignment
+    </button>
+
+    <a href="/assignments" class="btn btn-secondary">
+        Cancel
+    </a>
+
+  </form>
+</main>
+
+
+<%- include('partials/footer') %>
