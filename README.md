@@ -1,6 +1,6 @@
 # INFR3120 – Web and Scripting Programming
 ## Assignment 3 - CRUD Application
-### Christina Bheir - 100866664
+### Christina Bheir
 
 ## Project Description
 StudyTrack is a web based assignment tracking application. The objective is to help students organize coursework, manage deadlines and monitor the progress. As a student it’s difficult to keep track of all the deadlines without an application. StudyTrack has a user-friendly interface where students can manage their assignments. StudyTrack was developed with the use of Node.js, ExpressJS, MongoDB, Mongoose, Bootstrap, customized CSS and EJS templating. 
