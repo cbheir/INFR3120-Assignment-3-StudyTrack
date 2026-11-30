@@ -7,8 +7,8 @@ StudyTrack is a web based assignment tracking application. The objective is to h
 
 ## Project Links
 
-Live Application: https://infr3120-assignment-3-studytrack-1.onrender.com/
-GitHub Repository: https://github.com/cbheir/INFR3120-Assignment-3-StudyTrack.git 
+### Live Application: https://infr3120-assignment-3-studytrack-1.onrender.com/
+### GitHub Repository: https://github.com/cbheir/INFR3120-Assignment-3-StudyTrack.git 
 
 ## Application Design
 The colour scheme of StudyTrack consists of cream, soft pink and navy blue colours. I used Bootstrap and customized CSS for the components located in public/stylesheets/style.css. The application has four pages: splash homepage, my assignments, add assignment and edit assignment.
@@ -78,4 +78,4 @@ MVC approach used
 - CRUD Part 1.zip 
 - In Class register.ejs and login.ejs examples 
 - OpenAI was used for assistance on troubleshooting my errors 
-https://getbootstrap.com 
+- Bootstrap https://getbootstrap.com 
