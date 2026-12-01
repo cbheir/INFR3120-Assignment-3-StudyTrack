@@ -13,4 +13,13 @@ router.get('/', function(req, res, next) {
   res.render('index', { title: 'StudyTrack' });
 });
 
+// GET route to display login page, reference: week 11 recorded lecture 
+router.get('/login', function(req, res, next) {
+  if (!req.user) {
+    res.render('login', { title: 'Login'});
+  } else {
+    res.redirect('/assignments');
+  }
+});
+
 module.exports = router;
