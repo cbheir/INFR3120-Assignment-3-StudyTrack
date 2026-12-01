@@ -5,24 +5,46 @@ References:
 - In class register.ejs and login.ejs files for reference
 - bootstrap 5.3.8
 -->
-<nav>
-    <a href="/">Home</a>
-    <a href="/assignments">My Assignments</a>
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <% if (user) { %>
-    
-        <a href="/assignments/add">Add Assignment</a>
-    <span>Welcome, <%= user.displayName %></span>
+        <title><%= title %> | StudyTrack</title>
 
-    <form action="/logout" method="POST"
-          class="d-inline">      
-    <button type="submit" class="btn btn-link">
-        Logout
-    </button>   
- </form>
+        <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+        <link rel="stylesheet" href="/stylesheets/style.css">
+    </head>
 
- <% } else { %>
-    <a href="/login">Login</a>
- <% } %>
+    <body>
+        <header id="navigation">
+            <div class="container">
+                <h1>StudyTrack</h1>
 
-</nav>
+                <nav>
+                    <a href="/">Home</a>
+                    <a href="/assignments">My Assignments</a>
+
+                    <% if (user) { %>
+
+                        <a href="/assignments/add">Add Assignment</a>
+
+                        <span>Welcome, <%= user.displayName %></span>
+
+                        <form action="/logout" method="POST" class="d-inline">
+                            <button type="submit" class="btn btn-link">
+                                Logout
+                            </button>
+                        </form>
+
+                    <% } else { %>
+
+                    <a href="/login">Login</a>
+
+                    <% } %>
+                </nav>
+            </div>
+        </header>
+    </body>
+</html>
