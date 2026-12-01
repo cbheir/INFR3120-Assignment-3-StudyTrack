@@ -22,7 +22,7 @@ async function verifyUser(profile, provider, done) {
             {
                 $setOnInsert: {
                     displayName: profile.displayName ||
-                                 profile.username || 'StudyTracj=k User'
+                                 profile.username || 'StudyTrack User'
                 }
             },
             {

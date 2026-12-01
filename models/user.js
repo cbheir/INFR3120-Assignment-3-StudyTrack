@@ -9,12 +9,12 @@ const Schema = mongoose.Schema;
 
 const UserSchema = new Schema ({
     provider: String,
-    providerID: String,
+    providerId: String,
     displayName: String
 });
 
 UserSchema.index(
-    { provider: 1, providerID: 1 },
+    { provider: 1, providerId: 1 },
     { unique: true }
 );
 
