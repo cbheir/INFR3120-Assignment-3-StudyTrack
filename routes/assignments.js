@@ -7,7 +7,7 @@ INFR3120U Lecture Slides and In Class Material
 */
 
 // import express
-var express = require('express')
+var express = require('express');
 
 // create express router
 var router = express.Router();
@@ -15,23 +15,31 @@ var router = express.Router();
 // import assignment controller
 const assignmentController = require('../controllers/assignment');
 
+function requireAuth(req, res, next) {
+    if (!req.isAuthenticated()) {
+        return res.redirect('/login');
+    }
+
+    next();
+}
+
 // GET route, display all assignments
 router.get('/', assignmentController.list);
 
 // GET route to display assignment creation form
-router.get('/add', assignmentController.displayAdd);
+router.get('/add', requireAuth, assignmentController.displayAdd);
 
 // POST route to save new assignment
-router.post('/add', assignmentController.create);
+router.post('/add', requireAuth, assignmentController.create);
 
 // display edit assignment form
 router.get('/edit/:id', assignmentController.displayEdit);
 
 // submit updated assignment info
-router.post('/edit/:id', assignmentController.update);
+router.post('/edit/:id', requireAuth, assignmentController.update);
 
 // POST route to delete assignment
-router.post('/delete/:id', assignmentController.delete);
+router.post('/delete/:id', requireAuth, assignmentController.delete);
 
 // export router
 module.exports = router;

@@ -9,15 +9,26 @@ References:
 <%- include('partials/header') %>
 
 <main class="container" id="assignment-list">
+
 <!-- page heading for assignments -->
  <h2>My Assignments</h2>
 
  <p>View and manage your academic assignments.</p>
 
  <!-- link to assignment creation page -->
+  <% if (user) { %>
   <a href="/assignments/add" class="btn btn-primary">
     Add Assignment
   </a>
+
+  <% } else { %>
+
+<p> 
+    <a href="/login">Login</a>
+    to create, edit, or delete assignments.
+</p>
+<% } %>
+
 
   <!-- display assignment records -->
    <table class="table table-bordered table-striped">
@@ -42,6 +53,8 @@ References:
                 <td><%= assignments[i].status %></td>
                 <td><%= assignments[i].description %></td>
                 <td>
+                    
+                    <% if (user) { %>
                     <a href="/assignments/edit/<%= assignments[i]._id %>"
                         class="btn btn-primary">
                         Edit
@@ -55,6 +68,11 @@ References:
                             Delete
                         </button>
                     </form>
+
+                <% } else {%>
+                    View Only
+
+                <% } %>
 
 
                 </td>
