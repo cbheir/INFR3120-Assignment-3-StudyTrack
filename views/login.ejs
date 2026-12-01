@@ -1,0 +1,28 @@
+<!--
+References:
+- INFR3120U Lecture slides & in class exercise materials
+- login.ejs in class material
+- CRUD and Authentication Week 11 Recorded Lecture
+-->
+
+<p>Sign in to create, edit and delete assignments.</p>
+
+<!-- google authentication -->
+ <form action="/auth/google" method="GET">
+    <button type="submit" class="btn btn-primary mb-3">
+        Login with Google
+    </button>
+ </form>
+
+ <!-- github authentication -->
+  <form action="/auth/github" method="GET">
+    <button type="submit" class="btn btn-dark mb-3">
+        Login with GitHub
+    </button>
+  </form>
+
+  <a href="/assignments">Continue as a Guest</a>
+
+</main>
+
+<%- include('partials/footer') %>
