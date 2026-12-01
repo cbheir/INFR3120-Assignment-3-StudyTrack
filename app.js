@@ -28,8 +28,10 @@ let DB = require('./config/db');
 // connect to mongodb atlas
 mongoose.connect(DB.URI);
 
-// register assignment model
+// register assignment model and authentication model & strategies
 require('./models/assignment');
+require('./models/user');
+require('./config/passport');
 
 // import assignment routes
 var assignmentsRouter = require('./routes/assignments')
